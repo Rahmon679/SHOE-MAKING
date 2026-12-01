@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Browse beginner-friendly shoemaking classes in leatherwork, sneakers, sandals, dress shoes, and finishing.">
+  <title>Courses — Form & Sole</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Form and Sole home"><span class="brand-mark">f<span>&</span>s</span><span class="brand-name">FORM & SOLE</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link active" href="courses.html">Courses</a><a class="nav-link" href="contact.html">Contact</a>
+      <a class="nav-cta" href="#course-catalog">Find your first class <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="catalog-page-hero section-wrap"><p class="eyebrow">The learning studio</p><h1>Find your <em>footing.</em></h1><p>From your first hand stitch to the final polish, find a practical class that makes you excited to get started.</p><div class="catalog-intro-stats"><span>06 thoughtful classes</span><span>Self-paced learning</span><span>Made for curious makers</span></div></section>
+    <section class="catalog section-wrap catalog-page-grid">
+      <div class="section-heading catalog-heading"><div><p class="eyebrow">Choose your starting point</p><h2>Make your <em>first pair.</em></h2><p class="section-subtitle">A little inspiration, a lot of practical know-how. Start anywhere.</p></div><span class="catalog-count" id="course-count"></span></div>
+      <div class="filter-row" role="group" aria-label="Filter courses">
+        <button class="filter-chip selected" type="button" data-filter="All" aria-pressed="true">All classes <span>06</span></button>
+        <button class="filter-chip" type="button" data-filter="Foundations" aria-pressed="false">Foundations</button>
+        <button class="filter-chip" type="button" data-filter="Leather" aria-pressed="false">Leatherwork</button>
+        <button class="filter-chip" type="button" data-filter="Everyday" aria-pressed="false">Everyday shoes</button>
+        <button class="filter-chip" type="button" data-filter="Finishing" aria-pressed="false">Design & finish</button>
+      </div>
+      <div class="course-grid catalog-grid" id="course-catalog"></div>
+    </section>
+    <section class="courses-help"><p class="eyebrow">Not sure where to start?</p><h2>Tell us what you’d love<br><em>to learn to make.</em></h2><a class="text-link" href="contact.html">Ask us for a little guidance <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark">f<span>&</span>s</span><span class="brand-name">FORM & SOLE</span></a><p>Made with care, for makers everywhere.</p><a href="contact.html">Get in touch ↗</a><span>© 2025 Form & Sole</span></footer>
+</body>
+</html>

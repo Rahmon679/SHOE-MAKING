@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Contact Form & Sole with questions about beginner shoemaking classes, materials, or your next project.">
+  <title>Contact — Form & Sole</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Form and Sole home"><span class="brand-mark">f<span>&</span>s</span><span class="brand-name">FORM & SOLE</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="courses.html">Courses</a><a class="nav-link active" href="contact.html">Contact</a>
+      <a class="nav-cta" href="courses.html">Find your first class <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="contact-page-hero section-wrap"><p class="eyebrow">We’re all ears</p><h1>Good questions<br>make <em>good makers.</em></h1><p>Wondering which class to start with? Need a little encouragement? Send us a note—we’d love to hear what you’re dreaming up.</p></section>
+    <section class="contact-section contact-page-section"><div class="section-wrap contact-inner">
+      <div class="contact-copy"><p class="eyebrow eyebrow-light">Let’s talk making</p><h2>Every good project<br>starts with a question.</h2><p>Tell us what you’re excited about, where you’re getting stuck, or just say hello. We’ll point you toward a good next step.</p><a href="mailto:hello@formandsole.com" class="contact-email">hello@formandsole.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest ↗</a></div></div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-pair"><label>Your name<input name="name" autocomplete="name" placeholder="How should we call you?" required></label><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label></div>
+        <label>What’s on your mind?<input name="subject" placeholder="A question, an idea, a hello…" required></label>
+        <label>Your message<textarea name="message" rows="3" placeholder="Tell us a little more…" required></textarea></label>
+        <button class="button button-cream" type="submit">Send your note <span aria-hidden="true">↗</span></button><p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+    <section class="contact-bottom section-wrap"><p class="eyebrow">Rather browse first?</p><h2>There’s a first pair<br><em>with your name on it.</em></h2><a class="text-link" href="courses.html">Explore all classes <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark">f<span>&</span>s</span><span class="brand-name">FORM & SOLE</span></a><p>Made with care, for makers everywhere.</p><a href="courses.html">Explore all courses ↗</a><span>© 2025 Form & Sole</span></footer>
+</body>
+</html>
